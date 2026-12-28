@@ -1,41 +1,26 @@
 # 👋 Olá, eu sou Alex Kauan
 
-💻 Desenvolvedor Front-End  
-🚀 Focado em criar soluções web modernas e eficientes
-
----
+**Desenvolvedor Front-End em formação**, criando sites modernos e responsivos.
 
 ## 🧠 Sobre mim
-- 📚 Experiência com HTML e CSS
-- 🚀 Evoluindo em JavaScript e React
-- 🎯 Em busca de oportunidades para atuar como desenvolvedor
 
----
+Sou apaixonado por tecnologia e gosto de transformar ideias em páginas na web. Tenho experiência com HTML, CSS e JavaScript, estou evoluindo em React e busco minha primeira oportunidade como desenvolvedor.
 
-## 🚀 O que eu faço
+## 💼 O que eu faço
 
-### 💼 Desenvolvimento Web
+- 🌐 **Sites:** páginas modernas e organizadas
+- 📱 **Responsividade:** layouts que se adaptam ao celular e ao computador
+- ✨ **Interfaces:** telas intuitivas, com foco na experiência do usuário
 
-✔️ Criação de sites profissionais e modernos  
-✔️ Desenvolvimento de interfaces responsivas (mobile e desktop)  
-✔️ Construção de landing pages para presença digital  
-
-💡 Objetivo: criar soluções digitais eficientes, com foco em performance, usabilidade e experiência do usuário
-
----
+<div align="center">
 
 ## 🛠️ Tecnologias
 
-![HTML](https://img.shields.io/badge/HTML-FF5722?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-2196F3?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
----
+<img src="https://skillicons.dev/icons?i=html,css,js" height="36" alt="Tecnologias">
 
 ## 📫 Contato
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/83981643874)
+<a href="https://linkedin.com/in/alex-kauan"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn"></a>
+<a href="mailto:alexkaauandossantossousa00@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" alt="E-mail"></a>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexdeoliveirasousaoliveira@email.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alex-kauan)
+</div>
